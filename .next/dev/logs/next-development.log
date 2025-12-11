@@ -1,0 +1,1531 @@
+[00:00:03.494] Server  LOG      ✓ Ready in 2.6s
+[00:00:15.222] Server  LOG      ○ Compiling / ...
+[00:00:19.930] Server  ERROR    ⨯ ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-client] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+
+./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-ssr] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+
+./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-client] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+
+./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-ssr] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+[00:00:22.978] Server  WARN     ⚠ Cross origin request detected from 172.16.0.2 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[00:00:23.031] Browser ERROR   uncaughtError: Error: ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-client] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+[00:00:23.298] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-client] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:00:23.298] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-ssr] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:00:23.298] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-client] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:00:23.298] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-ssr] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:00:23.680] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-client] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:00:23.680] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-ssr] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:00:23.680] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-client] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:00:23.680] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-ssr] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:56.250] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-client] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:56.250] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-ssr] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:56.251] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-client] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:56.251] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-ssr] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:56.251] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-client] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:56.251] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-ssr] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:56.251] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-client] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:56.251] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-ssr] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:56.251] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-client] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:56.251] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-ssr] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:56.251] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-client] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:56.251] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-ssr] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:56.251] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-client] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:56.251] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-ssr] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:56.251] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-client] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:56.251] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-ssr] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.240] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-client] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-ssr] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-client] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-ssr] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-client] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-ssr] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-client] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-ssr] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-client] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-ssr] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-client] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-ssr] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-client] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-ssr] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-client] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-ssr] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-client] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:22:1
+Export Transaction doesn't exist in target module
+  20 |   useIotaClientQuery,
+  21 | } from "@iota/dapp-kit"
+> 22 | import { Transaction } from "@iota/iota-sdk/transactions"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+  25 |
+
+The export Transaction was not found in module [project]/node_modules/@iota/iota-sdk/dist/esm/transactions/export.js [app-ssr] (ecmascript).
+Did you mean to import Transactions?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-client] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:01:57.241] Browser ERROR   ./hooks/useContract.ts:16:1
+Export useSignAndExecuteTransaction doesn't exist in target module
+  14 |
+  15 | import { useState, useEffect } from "react"
+> 16 | import {
+     | ^^^^^^^^
+> 17 |   useCurrentAccount,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 18 |   useIotaClient,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 19 |   useSignAndExecuteTransaction,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 20 |   useIotaClientQuery,
+     | ^^^^^^^^^^^^^^^^^^^^
+> 21 | } from "@iota/dapp-kit"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { Transaction } from "@iota/iota-sdk/transactions"
+  23 | import { useNetworkVariable } from "@/lib/config"
+  24 | import type { IotaObjectData } from "@iota/iota-sdk/client"
+
+The export useSignAndExecuteTransaction was not found in module [project]/node_modules/@iota/dapp-kit/dist/esm/index.js [app-ssr] (ecmascript).
+Did you mean to import useSignAndExecuteTransactionBlock?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./hooks/useContract.ts [Client Component Browser]
+    ./components/sample.tsx [Client Component Browser]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./hooks/useContract.ts [Client Component SSR]
+    ./components/sample.tsx [Client Component SSR]
+    ./components/sample.tsx [Server Component]
+    ./app/page.tsx [Server Component]
